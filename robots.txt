@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://minvolume.piggydance.tech/sitemap.xml

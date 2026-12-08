@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Androidの最小音量がうるさい時の対処法｜さらに最大−40 dB下げる方法</title>
+  <meta name="description" content="AndroidスマホやBluetoothイヤホンの最小音量が大きすぎる原因と、Min Volumeを使って最小音量よりさらに最大−40 dBまで1 dB単位で下げる手順を解説。" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://minvolume.piggydance.tech/ja/guides/android-minimum-volume-too-loud/" />
+  <link rel="icon" type="image/png" sizes="512x512" href="https://minvolume.piggydance.tech/assets/icon-512.png" />
+  <link rel="apple-touch-icon" href="https://minvolume.piggydance.tech/assets/icon-512.png" />
+  <meta name="theme-color" content="#000000" />
+  <meta property="og:site_name" content="Min Volume" />
+  <meta property="og:title" content="Androidの最小音量がうるさい時の対処法｜さらに最大−40 dB下げる方法" />
+  <meta property="og:description" content="AndroidスマホやBluetoothイヤホンの最小音量が大きすぎる原因と、Min Volumeを使って最小音量よりさらに最大−40 dBまで1 dB単位で下げる手順を解説。" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://minvolume.piggydance.tech/ja/guides/android-minimum-volume-too-loud/" />
+  <meta property="og:image" content="https://minvolume.piggydance.tech/assets/og-cover.png" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="500" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Androidの最小音量がうるさい時の対処法｜さらに最大−40 dB下げる方法" />
+  <meta name="twitter:description" content="AndroidスマホやBluetoothイヤホンの最小音量が大きすぎる原因と、Min Volumeを使って最小音量よりさらに最大−40 dBまで1 dB単位で下げる手順を解説。" />
+  <meta name="twitter:image" content="https://minvolume.piggydance.tech/assets/og-cover.png" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Min Volume",
+      "item": "https://minvolume.piggydance.tech/ja/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Androidの最小音量がうるさい時の対処法｜最小以下まで1 dB単位で下げる方法",
+      "item": "https://minvolume.piggydance.tech/ja/guides/android-minimum-volume-too-loud/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Androidの最小音量がうるさい時の対処法｜最小以下まで1 dB単位で下げる方法",
+  "description": "AndroidスマホやBluetoothイヤホンの最小音量が大きすぎる原因と、Min Volumeを使って最小音量よりさらに最大−40 dBまで1 dB単位で下げる手順を解説。",
+  "inLanguage": "ja",
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08",
+  "image": "https://minvolume.piggydance.tech/assets/og-cover.png",
+  "author": {
+    "@type": "Organization",
+    "name": "PiggyDance",
+    "url": "https://piggydance.tech/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "PiggyDance",
+    "url": "https://piggydance.tech/"
+  },
+  "mainEntityOfPage": "https://minvolume.piggydance.tech/ja/guides/android-minimum-volume-too-loud/"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Androidの最小音量がうるさい時の対処法｜最小以下まで1 dB単位で下げる方法",
+  "description": "AndroidスマホやBluetoothイヤホンの最小音量が大きすぎる原因と、Min Volumeを使って最小音量よりさらに最大−40 dBまで1 dB単位で下げる手順を解説。",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Min Volume をインストールして起動",
+      "text": "普段どおり音楽や動画を再生し、端末の音量ボタンを最小（1目盛り）にします。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "縦型スライダーを下にスライド",
+      "text": "画面中央のスライダーを下に引くだけで −1 dB〜−40 dB まで 1 dB 単位で静かに調整できます（一番上まで戻すと OFF）。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "必要に応じて Bluetooth 設定とタイマーを活用",
+      "text": "Bluetooth イヤホンで変化が小さい場合は、Android の開発者向けオプションで「絶対音量を無効にする」をオンにして再接続してください。就寝時は右上の月アイコンからフェードアウト付きスリープタイマーも設定できます。"
+    }
+  ]
+}
+  </script>
+  <style>
+:root {
+  --bg: #000000;
+  --surface: #0e0e10;
+  --surface-2: #161618;
+  --border: rgba(255, 255, 255, 0.10);
+  --border-strong: rgba(255, 255, 255, 0.22);
+  --text: #f5f5f7;
+  --muted: #98989f;
+  --accent: #f5f5f7;
+  --ink: #0a0a0c;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "PingFang SC", "Apple SD Gothic Neo", "Noto Sans CJK SC", sans-serif;
+  background: radial-gradient(ellipse at top center, #17171b 0%, var(--bg) 52%);
+  color: var(--text);
+  line-height: 1.68;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+.wrap { max-width: 980px; margin: 0 auto; padding: 24px 20px 80px; }
+nav {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+  gap: 14px; padding-bottom: 18px; border-bottom: 1px solid var(--border); margin-bottom: 44px;
+}
+.brand {
+  display: inline-flex; align-items: center; gap: 10px; text-decoration: none;
+  font-weight: 700; font-size: 1.05rem; letter-spacing: -0.02em;
+}
+.brand img { width: 28px; height: 28px; border-radius: 7px; }
+.lang-nav { display: flex; flex-wrap: wrap; gap: 6px; }
+.lang-nav a {
+  text-decoration: none; font-size: 0.82rem; padding: 5px 11px; border-radius: 999px;
+  background: var(--surface); border: 1px solid var(--border); color: var(--muted);
+  transition: border-color .15s, color .15s, background .15s;
+}
+.lang-nav a:hover { border-color: var(--border-strong); color: var(--text); }
+.lang-nav a.active { background: var(--accent); color: var(--ink); border-color: var(--accent); font-weight: 700; }
+
+.hero {
+  display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 36px; align-items: center;
+  padding: 16px 0 40px;
+}
+@media (max-width: 760px) {
+  .hero { grid-template-columns: 1fr; text-align: center; }
+  .hero-actions { justify-content: center; }
+  .fader-demo { margin: 0 auto; }
+}
+.eyebrow {
+  display: inline-block; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.04em;
+  color: var(--muted); background: var(--surface-2); border: 1px solid var(--border);
+  padding: 5px 13px; border-radius: 999px; margin-bottom: 18px;
+}
+h1 {
+  font-size: clamp(2rem, 4.6vw, 3.15rem); line-height: 1.12; letter-spacing: -0.03em;
+  margin: 0 0 18px; font-weight: 700;
+}
+.lead { color: var(--muted); font-size: 1.06rem; margin: 0 0 28px; max-width: 560px; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.cta {
+  display: inline-flex; align-items: center; gap: 8px; padding: 13px 24px; border-radius: 14px;
+  background: var(--accent); color: var(--ink); font-weight: 700; text-decoration: none;
+  font-size: 0.96rem; transition: opacity .15s, transform .15s;
+}
+.cta:hover { opacity: 0.92; transform: translateY(-1px); }
+.cta-secondary {
+  display: inline-flex; align-items: center; gap: 6px; padding: 12px 18px; border-radius: 14px;
+  background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
+  text-decoration: none; font-size: 0.9rem; font-weight: 600;
+}
+.cta-secondary:hover { border-color: var(--border-strong); }
+
+.fader-demo {
+  width: 240px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: 34px; padding: 26px 20px; text-align: center;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7);
+}
+.fader-readout {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 2.35rem; font-weight: 700; letter-spacing: -0.03em; margin-bottom: 18px;
+}
+.fader-readout span { font-size: 1rem; color: var(--muted); font-weight: 500; margin-left: 3px; }
+.capsule {
+  width: 94px; height: 220px; margin: 0 auto; border-radius: 30px;
+  background: #161618; border: 1px solid rgba(255,255,255,0.14);
+  position: relative; overflow: hidden;
+}
+.capsule-fill {
+  position: absolute; bottom: 0; left: 0; right: 0; height: 42%;
+  background: linear-gradient(to bottom, #ffffff 0%, #f5f5f7 18%);
+}
+.capsule-tick {
+  position: absolute; left: 50%; transform: translateX(-50%);
+  width: 14px; height: 1.5px; border-radius: 2px;
+}
+.capsule-note { font-size: 0.76rem; color: var(--muted); margin-top: 14px; }
+
+.section { margin-top: 60px; }
+.section h2 { font-size: 1.5rem; letter-spacing: -0.02em; margin: 0 0 18px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(265px, 1fr)); gap: 16px; }
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 22px;
+}
+.card h3 { margin: 0 0 8px; font-size: 1.04rem; }
+.card p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+a.guide-card {
+  display: block; text-decoration: none;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 20px;
+  transition: border-color .15s, transform .15s;
+}
+a.guide-card:hover { border-color: var(--border-strong); transform: translateY(-2px); }
+a.guide-card h3 { margin: 0 0 6px; font-size: 1.02rem; }
+a.guide-card p { margin: 0; color: var(--muted); font-size: 0.9rem; }
+.guide-tag {
+  display: inline-block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em;
+  color: var(--muted); margin-bottom: 8px;
+}
+
+details {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+  padding: 16px 20px; margin-bottom: 10px;
+}
+summary { cursor: pointer; font-weight: 600; font-size: 0.98rem; }
+details p { color: var(--muted); margin: 10px 0 0; font-size: 0.93rem; }
+
+article.guide { max-width: 740px; }
+article.guide h2 { margin-top: 34px; font-size: 1.32rem; }
+article.guide p, article.guide li { color: #c7c7cf; font-size: 0.98rem; }
+article.guide ol, article.guide ul { padding-left: 22px; }
+article.guide li { margin-bottom: 8px; }
+.breadcrumb { font-size: 0.84rem; color: var(--muted); margin-bottom: 20px; }
+.breadcrumb a { color: var(--muted); text-decoration: none; }
+.breadcrumb a:hover { color: var(--text); }
+.callout {
+  background: var(--surface-2); border: 1px solid var(--border); border-radius: 18px;
+  padding: 20px 22px; margin: 28px 0;
+}
+
+footer {
+  margin-top: 72px; padding-top: 22px; border-top: 1px solid var(--border);
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+  gap: 14px; color: var(--muted); font-size: 0.85rem;
+}
+footer a { color: var(--muted); text-decoration: none; margin-left: 16px; }
+footer a:hover { color: var(--text); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav aria-label="Primary">
+      <a class="brand" href="https://minvolume.piggydance.tech/ja/">
+        <img src="https://minvolume.piggydance.tech/assets/icon-512.png" alt="Min Volume icon" width="28" height="28" />
+        <span>Min Volume</span>
+      </a>
+      <div class="lang-nav" aria-label="Language">
+        <a href="https://minvolume.piggydance.tech/" hreflang="en">EN</a>
+        <a href="https://minvolume.piggydance.tech/ja/" class="active" hreflang="ja">日本語</a>
+        <a href="https://minvolume.piggydance.tech/zh/" hreflang="zh-Hans">简体中文</a>
+        <a href="https://minvolume.piggydance.tech/zh-tw/" hreflang="zh-Hant">繁體中文</a>
+        <a href="https://minvolume.piggydance.tech/ko/" hreflang="ko">한국어</a>
+      </div>
+    </nav>
+
+    <main>
+      <div class="breadcrumb">
+        <a href="https://minvolume.piggydance.tech/ja/">Min Volume</a> / <span>Androidの最小音量がうるさい時の対処法</span>
+      </div>
+
+      <article class="guide">
+        <h1>Androidの最小音量がうるさい時の対処法｜最小以下まで1 dB単位で下げる方法</h1>
+        <p class="lead">夜中に布団の中で動画・ラジオ・ASMRを聴くときや、感度の高いイヤホンを使うとき、「最小1目盛りでもまだうるさい」と感じるAndroid端末は少なくありません。</p>
+
+        <h2>なぜ最小音量（1目盛り）でも大きく聞こえるのか</h2>
+        <p>Android端末の音量ボタンはメーカーごとに15〜25段階ほどに区切られており、0（ミュート）から1への段差が大きく設計されている機種が多くあります。</p>
+        <p>特にBluetoothイヤホンやカナル型イヤホンでは、端末側の「絶対音量」機能と相まって、最小でも静かな寝室では大きすぎることがよく起きます。</p>
+        <h2>Min Volume なら最小音量以下を 1 dB 刻みで調整</h2>
+        <p>Min Volume は対応端末のメディア音声出力に −1 dB〜−40 dB の減衰を適用します。フォアグラウンドサービスでバックグラウンド動作するため、YouTube・Spotify・ラジオアプリへ切り替えても極小音量が続きます。</p>
+        <p>着信・通話中や目覚ましアラーム再生時は自動で一時停止されるため、朝の目覚ましや大切な電話を逃す心配もありません。</p>
+
+        <h2>最小音量よりさらに小さくする3ステップ</h2>
+        <ol>
+          <li><strong>Min Volume をインストールして起動</strong> — 普段どおり音楽や動画を再生し、端末の音量ボタンを最小（1目盛り）にします。</li>
+          <li><strong>縦型スライダーを下にスライド</strong> — 画面中央のスライダーを下に引くだけで −1 dB〜−40 dB まで 1 dB 単位で静かに調整できます（一番上まで戻すと OFF）。</li>
+          <li><strong>必要に応じて Bluetooth 設定とタイマーを活用</strong> — Bluetooth イヤホンで変化が小さい場合は、Android の開発者向けオプションで「絶対音量を無効にする」をオンにして再接続してください。就寝時は右上の月アイコンからフェードアウト付きスリープタイマーも設定できます。</li>
+        </ol>
+
+        <div class="callout">
+          <h3 style="margin:0 0 8px;">就寝前の極小音量をもっと快適に</h3>
+          <p style="margin:0 0 16px;">1 dB 精密調整・スリープタイマー・通話/アラーム自動一時停止・目に優しいダークUIを搭載。</p>
+          <a class="cta" href="https://play.google.com/store/apps/details?id=com.piggydance.minvolume" target="_blank" rel="noopener">Google Play で入手</a>
+        </div>
+
+        <h2>関連ページ</h2>
+        <ul>
+          <li><a href="https://minvolume.piggydance.tech/ja/">最小音量 Min Volume 日本語トップページ</a></li>
+          <li><a href="https://minvolume.piggydance.tech/guides/bluetooth-earbuds-too-loud-minimum-volume/">Bluetooth Earbuds Too Loud at Minimum Volume? (English)</a></li>
+          <li><a href="https://minvolume.piggydance.tech/guides/asmr-sleep-timer-fade-out-android/">ASMR &amp; Podcast Sleep Timer Setup (English)</a></li>
+        </ul>
+      </article>
+    </main>
+
+    <footer>
+      <span>© 2026 <a href="https://piggydance.tech/" style="margin-left:0;">PiggyDance</a> · Min Volume for Android</span>
+      <div>
+        <a href="https://minvolume.piggydance.tech/ja/">Home</a>
+        <a href="https://minvolume.piggydance.tech/privacy.html">プライバシーポリシー</a>
+        <a href="https://play.google.com/store/apps/details?id=com.piggydance.minvolume" target="_blank" rel="noopener">Google Play</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
