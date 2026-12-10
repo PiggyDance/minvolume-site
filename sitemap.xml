@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://minvolume.piggydance.tech/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://minvolume.piggydance.tech/" />
@@ -15,7 +15,7 @@
   </url>
   <url>
     <loc>https://minvolume.piggydance.tech/ja/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://minvolume.piggydance.tech/" />
@@ -27,7 +27,7 @@
   </url>
   <url>
     <loc>https://minvolume.piggydance.tech/zh/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://minvolume.piggydance.tech/" />
@@ -39,7 +39,7 @@
   </url>
   <url>
     <loc>https://minvolume.piggydance.tech/zh-tw/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://minvolume.piggydance.tech/" />
@@ -51,7 +51,7 @@
   </url>
   <url>
     <loc>https://minvolume.piggydance.tech/ko/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://minvolume.piggydance.tech/" />
@@ -63,37 +63,37 @@
   </url>
   <url>
     <loc>https://minvolume.piggydance.tech/guides/android-volume-too-loud-lowest-setting/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://minvolume.piggydance.tech/guides/bluetooth-earbuds-too-loud-minimum-volume/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://minvolume.piggydance.tech/guides/asmr-sleep-timer-fade-out-android/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://minvolume.piggydance.tech/ja/guides/android-minimum-volume-too-loud/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://minvolume.piggydance.tech/zh/guides/android-minimum-volume-too-loud/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://minvolume.piggydance.tech/privacy.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
