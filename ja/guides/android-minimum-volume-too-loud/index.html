@@ -49,8 +49,8 @@
   "headline": "Androidの最小音量がうるさい時の対処法｜最小以下まで1 dB単位で下げる方法",
   "description": "AndroidスマホやBluetoothイヤホンの最小音量が大きすぎる原因と、Min Volumeを使って最小音量よりさらに最大−40 dBまで1 dB単位で下げる手順を解説。",
   "inLanguage": "ja",
-  "datePublished": "2026-12-10",
-  "dateModified": "2026-12-10",
+  "datePublished": "2026-12-15",
+  "dateModified": "2026-12-15",
   "image": "https://minvolume.piggydance.tech/assets/og-cover.png",
   "author": {
     "@type": "Organization",
@@ -75,8 +75,8 @@
     {
       "@type": "HowToStep",
       "position": 1,
-      "name": "Min Volume をインストールして起動",
-      "text": "普段どおり音楽や動画を再生し、端末の音量ボタンを最小（1目盛り）にします。"
+      "name": "ワンタップで端末の最小音量へ",
+      "text": "Min Volume を開き、スライダー下の「端末の最小音量」ボタンを押すとミュートにならず最小1目盛りへ即設定できます。"
     },
     {
       "@type": "HowToStep",
@@ -87,8 +87,8 @@
     {
       "@type": "HowToStep",
       "position": 3,
-      "name": "必要に応じて Bluetooth 設定とタイマーを活用",
-      "text": "Bluetooth イヤホンで変化が小さい場合は、Android の開発者向けオプションで「絶対音量を無効にする」をオンにして再接続してください。就寝時は右上の月アイコンからフェードアウト付きスリープタイマーも設定できます。"
+      "name": "Bluetooth 設定とスリープタイマーを活用",
+      "text": "Bluetooth イヤホンで変化が小さい場合は、Android の開発者向けオプションで「絶対音量を無効にする」をオンにして再接続してください。"
     }
   ]
 }
@@ -100,9 +100,9 @@
   --surface-2: #161618;
   --border: rgba(255, 255, 255, 0.10);
   --border-strong: rgba(255, 255, 255, 0.22);
-  --text: #f5f5f7;
-  --muted: #98989f;
-  --accent: #f5f5f7;
+  --text: #d4d4d8;
+  --muted: #91919a;
+  --accent: #c4c4c8;
   --ink: #0a0a0c;
 }
 * { box-sizing: border-box; }
@@ -110,7 +110,7 @@ html { scroll-behavior: smooth; }
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "PingFang SC", "Apple SD Gothic Neo", "Noto Sans CJK SC", sans-serif;
-  background: radial-gradient(ellipse at top center, #17171b 0%, var(--bg) 52%);
+  background: radial-gradient(ellipse at top center, #141418 0%, var(--bg) 54%);
   color: var(--text);
   line-height: 1.68;
   -webkit-font-smoothing: antialiased;
@@ -123,12 +123,12 @@ nav {
 }
 .brand {
   display: inline-flex; align-items: center; gap: 10px; text-decoration: none;
-  font-weight: 700; font-size: 1.05rem; letter-spacing: -0.02em;
+  font-weight: 700; font-size: 1.05rem; letter-spacing: -0.02em; color: #e2e2e6;
 }
 .brand img { width: 28px; height: 28px; border-radius: 7px; }
 .lang-nav { display: flex; flex-wrap: wrap; gap: 6px; }
 .lang-nav a {
-  text-decoration: none; font-size: 0.82rem; padding: 5px 11px; border-radius: 999px;
+  text-decoration: none; font-size: 0.78rem; padding: 4px 10px; border-radius: 999px;
   background: var(--surface); border: 1px solid var(--border); color: var(--muted);
   transition: border-color .15s, color .15s, background .15s;
 }
@@ -150,10 +150,10 @@ nav {
   padding: 5px 13px; border-radius: 999px; margin-bottom: 18px;
 }
 h1 {
-  font-size: clamp(2rem, 4.6vw, 3.15rem); line-height: 1.12; letter-spacing: -0.03em;
-  margin: 0 0 18px; font-weight: 700;
+  font-size: clamp(2rem, 4.6vw, 3.1rem); line-height: 1.13; letter-spacing: -0.03em;
+  margin: 0 0 18px; font-weight: 700; color: #e4e4e8;
 }
-.lead { color: var(--muted); font-size: 1.06rem; margin: 0 0 28px; max-width: 560px; }
+.lead { color: var(--muted); font-size: 1.04rem; margin: 0 0 28px; max-width: 560px; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 .cta {
   display: inline-flex; align-items: center; gap: 8px; padding: 13px 24px; border-radius: 14px;
@@ -169,37 +169,42 @@ h1 {
 .cta-secondary:hover { border-color: var(--border-strong); }
 
 .fader-demo {
-  width: 240px; background: var(--surface); border: 1px solid var(--border);
-  border-radius: 34px; padding: 26px 20px; text-align: center;
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7);
+  width: 244px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: 34px; padding: 24px 20px 22px; text-align: center;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
 }
 .fader-readout {
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 2.35rem; font-weight: 700; letter-spacing: -0.03em; margin-bottom: 18px;
+  font-size: 2.3rem; font-weight: 700; letter-spacing: -0.03em; margin-bottom: 16px; color: #d4d4d8;
 }
 .fader-readout span { font-size: 1rem; color: var(--muted); font-weight: 500; margin-left: 3px; }
 .capsule {
-  width: 94px; height: 220px; margin: 0 auto; border-radius: 30px;
-  background: #161618; border: 1px solid rgba(255,255,255,0.14);
+  width: 92px; height: 210px; margin: 0 auto; border-radius: 30px;
+  background: #161618; border: 1px solid rgba(255,255,255,0.12);
   position: relative; overflow: hidden;
 }
 .capsule-fill {
   position: absolute; bottom: 0; left: 0; right: 0; height: 42%;
-  background: linear-gradient(to bottom, #ffffff 0%, #f5f5f7 18%);
+  background: linear-gradient(to bottom, #ceced2 0%, #c4c4c8 22%);
 }
 .capsule-tick {
   position: absolute; left: 50%; transform: translateX(-50%);
   width: 14px; height: 1.5px; border-radius: 2px;
 }
-.capsule-note { font-size: 0.76rem; color: var(--muted); margin-top: 14px; }
+.min-pill {
+  display: inline-block; margin-top: 16px; padding: 6px 14px; border-radius: 999px;
+  background: #18181b; border: 1px solid rgba(255,255,255,0.14);
+  font-size: 0.76rem; color: var(--text); font-weight: 600;
+}
+.capsule-note { font-size: 0.74rem; color: var(--muted); margin-top: 10px; }
 
 .section { margin-top: 60px; }
-.section h2 { font-size: 1.5rem; letter-spacing: -0.02em; margin: 0 0 18px; }
+.section h2 { font-size: 1.48rem; letter-spacing: -0.02em; margin: 0 0 18px; color: #e2e2e6; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(265px, 1fr)); gap: 16px; }
 .card {
   background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 22px;
 }
-.card h3 { margin: 0 0 8px; font-size: 1.04rem; }
+.card h3 { margin: 0 0 8px; font-size: 1.03rem; color: #e0e0e4; }
 .card p { margin: 0; color: var(--muted); font-size: 0.92rem; }
 a.guide-card {
   display: block; text-decoration: none;
@@ -207,7 +212,7 @@ a.guide-card {
   transition: border-color .15s, transform .15s;
 }
 a.guide-card:hover { border-color: var(--border-strong); transform: translateY(-2px); }
-a.guide-card h3 { margin: 0 0 6px; font-size: 1.02rem; }
+a.guide-card h3 { margin: 0 0 6px; font-size: 1.01rem; color: #e0e0e4; }
 a.guide-card p { margin: 0; color: var(--muted); font-size: 0.9rem; }
 .guide-tag {
   display: inline-block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em;
@@ -218,12 +223,12 @@ details {
   background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
   padding: 16px 20px; margin-bottom: 10px;
 }
-summary { cursor: pointer; font-weight: 600; font-size: 0.98rem; }
+summary { cursor: pointer; font-weight: 600; font-size: 0.98rem; color: #dfdfE4; }
 details p { color: var(--muted); margin: 10px 0 0; font-size: 0.93rem; }
 
 article.guide { max-width: 740px; }
-article.guide h2 { margin-top: 34px; font-size: 1.32rem; }
-article.guide p, article.guide li { color: #c7c7cf; font-size: 0.98rem; }
+article.guide h2 { margin-top: 34px; font-size: 1.32rem; color: #e2e2e6; }
+article.guide p, article.guide li { color: #b8b8c2; font-size: 0.98rem; }
 article.guide ol, article.guide ul { padding-left: 22px; }
 article.guide li { margin-bottom: 8px; }
 .breadcrumb { font-size: 0.84rem; color: var(--muted); margin-bottom: 20px; }
@@ -252,10 +257,15 @@ footer a:hover { color: var(--text); }
       </a>
       <div class="lang-nav" aria-label="Language">
         <a href="https://minvolume.piggydance.tech/" hreflang="en">EN</a>
-        <a href="https://minvolume.piggydance.tech/ja/" class="active" hreflang="ja">日本語</a>
         <a href="https://minvolume.piggydance.tech/zh/" hreflang="zh-Hans">简体中文</a>
         <a href="https://minvolume.piggydance.tech/zh-tw/" hreflang="zh-Hant">繁體中文</a>
+        <a href="https://minvolume.piggydance.tech/ja/" class="active" hreflang="ja">日本語</a>
         <a href="https://minvolume.piggydance.tech/ko/" hreflang="ko">한국어</a>
+        <a href="https://minvolume.piggydance.tech/es/" hreflang="es">Español</a>
+        <a href="https://minvolume.piggydance.tech/fr/" hreflang="fr">Français</a>
+        <a href="https://minvolume.piggydance.tech/de/" hreflang="de">Deutsch</a>
+        <a href="https://minvolume.piggydance.tech/pt/" hreflang="pt">Português</a>
+        <a href="https://minvolume.piggydance.tech/ru/" hreflang="ru">Русский</a>
       </div>
     </nav>
 
@@ -272,19 +282,19 @@ footer a:hover { color: var(--text); }
         <p>Android端末の音量ボタンはメーカーごとに15〜25段階ほどに区切られており、0（ミュート）から1への段差が大きく設計されている機種が多くあります。</p>
         <p>特にBluetoothイヤホンやカナル型イヤホンでは、端末側の「絶対音量」機能と相まって、最小でも静かな寝室では大きすぎることがよく起きます。</p>
         <h2>Min Volume なら最小音量以下を 1 dB 刻みで調整</h2>
-        <p>Min Volume は対応端末のメディア音声出力に −1 dB〜−40 dB の減衰を適用します。フォアグラウンドサービスでバックグラウンド動作するため、YouTube・Spotify・ラジオアプリへ切り替えても極小音量が続きます。</p>
+        <p>Min Volume は対応端末のメディア音声出力に −1 dB〜−40 dB の減衰を適用し、ワンタップ「端末の最小音量」と Bluetooth 自動記憶にも対応します。</p>
         <p>着信・通話中や目覚ましアラーム再生時は自動で一時停止されるため、朝の目覚ましや大切な電話を逃す心配もありません。</p>
 
         <h2>最小音量よりさらに小さくする3ステップ</h2>
         <ol>
-          <li><strong>Min Volume をインストールして起動</strong> — 普段どおり音楽や動画を再生し、端末の音量ボタンを最小（1目盛り）にします。</li>
+          <li><strong>ワンタップで端末の最小音量へ</strong> — Min Volume を開き、スライダー下の「端末の最小音量」ボタンを押すとミュートにならず最小1目盛りへ即設定できます。</li>
           <li><strong>縦型スライダーを下にスライド</strong> — 画面中央のスライダーを下に引くだけで −1 dB〜−40 dB まで 1 dB 単位で静かに調整できます（一番上まで戻すと OFF）。</li>
-          <li><strong>必要に応じて Bluetooth 設定とタイマーを活用</strong> — Bluetooth イヤホンで変化が小さい場合は、Android の開発者向けオプションで「絶対音量を無効にする」をオンにして再接続してください。就寝時は右上の月アイコンからフェードアウト付きスリープタイマーも設定できます。</li>
+          <li><strong>Bluetooth 設定とスリープタイマーを活用</strong> — Bluetooth イヤホンで変化が小さい場合は、Android の開発者向けオプションで「絶対音量を無効にする」をオンにして再接続してください。</li>
         </ol>
 
         <div class="callout">
           <h3 style="margin:0 0 8px;">就寝前の極小音量をもっと快適に</h3>
-          <p style="margin:0 0 16px;">1 dB 精密調整・スリープタイマー・通話/アラーム自動一時停止・目に優しいダークUIを搭載。</p>
+          <p style="margin:0 0 16px;">1 dB 精密調整・ワンタップ最小音量・Bluetooth自動記憶・スリープタイマー・通話/アラーム自動一時停止を搭載。</p>
           <a class="cta" href="https://play.google.com/store/apps/details?id=com.piggydance.minvolume" target="_blank" rel="noopener">Google Play で入手</a>
         </div>
 

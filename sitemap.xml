@@ -3,103 +3,261 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://minvolume.piggydance.tech/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://minvolume.piggydance.tech/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://minvolume.piggydance.tech/ja/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://minvolume.piggydance.tech/zh/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://minvolume.piggydance.tech/zh-tw/" />
-    <xhtml:link rel="alternate" hreflang="ko" href="https://minvolume.piggydance.tech/ko/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://minvolume.piggydance.tech/" />
-  </url>
-  <url>
-    <loc>https://minvolume.piggydance.tech/ja/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://minvolume.piggydance.tech/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://minvolume.piggydance.tech/ja/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://minvolume.piggydance.tech/zh/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://minvolume.piggydance.tech/zh-tw/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://minvolume.piggydance.tech/ko/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://minvolume.piggydance.tech/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://minvolume.piggydance.tech/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://minvolume.piggydance.tech/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://minvolume.piggydance.tech/pt/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://minvolume.piggydance.tech/ru/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://minvolume.piggydance.tech/" />
   </url>
   <url>
     <loc>https://minvolume.piggydance.tech/zh/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://minvolume.piggydance.tech/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://minvolume.piggydance.tech/ja/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://minvolume.piggydance.tech/zh/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://minvolume.piggydance.tech/zh-tw/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://minvolume.piggydance.tech/ja/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://minvolume.piggydance.tech/ko/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://minvolume.piggydance.tech/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://minvolume.piggydance.tech/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://minvolume.piggydance.tech/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://minvolume.piggydance.tech/pt/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://minvolume.piggydance.tech/ru/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://minvolume.piggydance.tech/" />
   </url>
   <url>
     <loc>https://minvolume.piggydance.tech/zh-tw/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://minvolume.piggydance.tech/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://minvolume.piggydance.tech/ja/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://minvolume.piggydance.tech/zh/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://minvolume.piggydance.tech/zh-tw/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://minvolume.piggydance.tech/ja/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://minvolume.piggydance.tech/ko/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://minvolume.piggydance.tech/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://minvolume.piggydance.tech/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://minvolume.piggydance.tech/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://minvolume.piggydance.tech/pt/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://minvolume.piggydance.tech/ru/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://minvolume.piggydance.tech/" />
+  </url>
+  <url>
+    <loc>https://minvolume.piggydance.tech/ja/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://minvolume.piggydance.tech/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://minvolume.piggydance.tech/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://minvolume.piggydance.tech/zh-tw/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://minvolume.piggydance.tech/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://minvolume.piggydance.tech/ko/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://minvolume.piggydance.tech/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://minvolume.piggydance.tech/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://minvolume.piggydance.tech/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://minvolume.piggydance.tech/pt/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://minvolume.piggydance.tech/ru/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://minvolume.piggydance.tech/" />
   </url>
   <url>
     <loc>https://minvolume.piggydance.tech/ko/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://minvolume.piggydance.tech/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://minvolume.piggydance.tech/ja/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://minvolume.piggydance.tech/zh/" />
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://minvolume.piggydance.tech/zh-tw/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://minvolume.piggydance.tech/ja/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://minvolume.piggydance.tech/ko/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://minvolume.piggydance.tech/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://minvolume.piggydance.tech/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://minvolume.piggydance.tech/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://minvolume.piggydance.tech/pt/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://minvolume.piggydance.tech/ru/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://minvolume.piggydance.tech/" />
+  </url>
+  <url>
+    <loc>https://minvolume.piggydance.tech/es/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://minvolume.piggydance.tech/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://minvolume.piggydance.tech/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://minvolume.piggydance.tech/zh-tw/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://minvolume.piggydance.tech/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://minvolume.piggydance.tech/ko/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://minvolume.piggydance.tech/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://minvolume.piggydance.tech/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://minvolume.piggydance.tech/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://minvolume.piggydance.tech/pt/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://minvolume.piggydance.tech/ru/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://minvolume.piggydance.tech/" />
+  </url>
+  <url>
+    <loc>https://minvolume.piggydance.tech/fr/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://minvolume.piggydance.tech/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://minvolume.piggydance.tech/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://minvolume.piggydance.tech/zh-tw/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://minvolume.piggydance.tech/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://minvolume.piggydance.tech/ko/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://minvolume.piggydance.tech/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://minvolume.piggydance.tech/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://minvolume.piggydance.tech/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://minvolume.piggydance.tech/pt/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://minvolume.piggydance.tech/ru/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://minvolume.piggydance.tech/" />
+  </url>
+  <url>
+    <loc>https://minvolume.piggydance.tech/de/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://minvolume.piggydance.tech/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://minvolume.piggydance.tech/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://minvolume.piggydance.tech/zh-tw/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://minvolume.piggydance.tech/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://minvolume.piggydance.tech/ko/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://minvolume.piggydance.tech/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://minvolume.piggydance.tech/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://minvolume.piggydance.tech/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://minvolume.piggydance.tech/pt/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://minvolume.piggydance.tech/ru/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://minvolume.piggydance.tech/" />
+  </url>
+  <url>
+    <loc>https://minvolume.piggydance.tech/pt/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://minvolume.piggydance.tech/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://minvolume.piggydance.tech/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://minvolume.piggydance.tech/zh-tw/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://minvolume.piggydance.tech/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://minvolume.piggydance.tech/ko/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://minvolume.piggydance.tech/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://minvolume.piggydance.tech/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://minvolume.piggydance.tech/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://minvolume.piggydance.tech/pt/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://minvolume.piggydance.tech/ru/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://minvolume.piggydance.tech/" />
+  </url>
+  <url>
+    <loc>https://minvolume.piggydance.tech/ru/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://minvolume.piggydance.tech/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://minvolume.piggydance.tech/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://minvolume.piggydance.tech/zh-tw/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://minvolume.piggydance.tech/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://minvolume.piggydance.tech/ko/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://minvolume.piggydance.tech/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://minvolume.piggydance.tech/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://minvolume.piggydance.tech/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://minvolume.piggydance.tech/pt/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://minvolume.piggydance.tech/ru/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://minvolume.piggydance.tech/" />
   </url>
   <url>
     <loc>https://minvolume.piggydance.tech/guides/android-volume-too-loud-lowest-setting/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://minvolume.piggydance.tech/guides/bluetooth-earbuds-too-loud-minimum-volume/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://minvolume.piggydance.tech/guides/asmr-sleep-timer-fade-out-android/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://minvolume.piggydance.tech/ja/guides/android-minimum-volume-too-loud/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://minvolume.piggydance.tech/zh/guides/android-minimum-volume-too-loud/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://minvolume.piggydance.tech/zh/guides/bluetooth-earbuds-minimum-volume-too-loud/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://minvolume.piggydance.tech/zh-tw/guides/android-minimum-volume-too-loud/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://minvolume.piggydance.tech/ja/guides/android-minimum-volume-too-loud/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://minvolume.piggydance.tech/ko/guides/android-minimum-volume-too-loud/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://minvolume.piggydance.tech/es/guides/volumen-minimo-demasiado-alto-android/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://minvolume.piggydance.tech/de/guides/android-mindestlautstaerke-zu-laut/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://minvolume.piggydance.tech/fr/guides/volume-minimum-trop-fort-android/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://minvolume.piggydance.tech/pt/guides/volume-minimo-muito-alto-android/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://minvolume.piggydance.tech/ru/guides/minimalnaya-gromkost-slishkom-gromkaya-android/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://minvolume.piggydance.tech/privacy.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://minvolume.piggydance.tech/terms.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>

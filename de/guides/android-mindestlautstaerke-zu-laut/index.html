@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Android Mindestlautstärke zu laut? Ton um bis zu −40 dB leiser stellen</title>
+  <meta name="description" content="Warum Stufe 1 auf Android-Smartphones und Bluetooth-Kopfhörern nachts oft zu laut ist — und wie du den Ton mit Min Volume in 1-dB-Schritten unter das Minimum senkst." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://minvolume.piggydance.tech/de/guides/android-mindestlautstaerke-zu-laut/" />
+  <link rel="icon" type="image/png" sizes="512x512" href="https://minvolume.piggydance.tech/assets/icon-512.png" />
+  <link rel="apple-touch-icon" href="https://minvolume.piggydance.tech/assets/icon-512.png" />
+  <meta name="theme-color" content="#000000" />
+  <meta property="og:site_name" content="Min Volume" />
+  <meta property="og:title" content="Android Mindestlautstärke zu laut? Ton um bis zu −40 dB leiser stellen" />
+  <meta property="og:description" content="Warum Stufe 1 auf Android-Smartphones und Bluetooth-Kopfhörern nachts oft zu laut ist — und wie du den Ton mit Min Volume in 1-dB-Schritten unter das Minimum senkst." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://minvolume.piggydance.tech/de/guides/android-mindestlautstaerke-zu-laut/" />
+  <meta property="og:image" content="https://minvolume.piggydance.tech/assets/og-cover.png" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="500" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Android Mindestlautstärke zu laut? Ton um bis zu −40 dB leiser stellen" />
+  <meta name="twitter:description" content="Warum Stufe 1 auf Android-Smartphones und Bluetooth-Kopfhörern nachts oft zu laut ist — und wie du den Ton mit Min Volume in 1-dB-Schritten unter das Minimum senkst." />
+  <meta name="twitter:image" content="https://minvolume.piggydance.tech/assets/og-cover.png" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Min Volume",
+      "item": "https://minvolume.piggydance.tech/de/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Android Mindestlautstärke zu laut? So stellst du dein Handy noch leiser",
+      "item": "https://minvolume.piggydance.tech/de/guides/android-mindestlautstaerke-zu-laut/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Android Mindestlautstärke zu laut? So stellst du dein Handy noch leiser",
+  "description": "Warum Stufe 1 auf Android-Smartphones und Bluetooth-Kopfhörern nachts oft zu laut ist — und wie du den Ton mit Min Volume in 1-dB-Schritten unter das Minimum senkst.",
+  "inLanguage": "de",
+  "datePublished": "2026-12-15",
+  "dateModified": "2026-12-15",
+  "image": "https://minvolume.piggydance.tech/assets/og-cover.png",
+  "author": {
+    "@type": "Organization",
+    "name": "PiggyDance",
+    "url": "https://piggydance.tech/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "PiggyDance",
+    "url": "https://piggydance.tech/"
+  },
+  "mainEntityOfPage": "https://minvolume.piggydance.tech/de/guides/android-mindestlautstaerke-zu-laut/"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Android Mindestlautstärke zu laut? So stellst du dein Handy noch leiser",
+  "description": "Warum Stufe 1 auf Android-Smartphones und Bluetooth-Kopfhörern nachts oft zu laut ist — und wie du den Ton mit Min Volume in 1-dB-Schritten unter das Minimum senkst.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Niedrigste Systemlautstärke tippen",
+      "text": "Tippe in Min Volume auf die Taste unter dem Regler, um die Systemlautstärke direkt auf Stufe 1 zu setzen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Vertikalregler in 1-dB-Schritten absenken",
+      "text": "Ziehe den Regler nach unten bis zur angenehmen Einschlaf-Lautstärke (z. B. −20 dB)."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Optional: Bluetooth-Entwickleroption",
+      "text": "Aktiviere bei Bedarf „Absolute Lautstärke deaktivieren“ in den Android-Entwickleroptionen und verbinde deine Earbuds erneut."
+    }
+  ]
+}
+  </script>
+  <style>
+:root {
+  --bg: #000000;
+  --surface: #0e0e10;
+  --surface-2: #161618;
+  --border: rgba(255, 255, 255, 0.10);
+  --border-strong: rgba(255, 255, 255, 0.22);
+  --text: #d4d4d8;
+  --muted: #91919a;
+  --accent: #c4c4c8;
+  --ink: #0a0a0c;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "PingFang SC", "Apple SD Gothic Neo", "Noto Sans CJK SC", sans-serif;
+  background: radial-gradient(ellipse at top center, #141418 0%, var(--bg) 54%);
+  color: var(--text);
+  line-height: 1.68;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+.wrap { max-width: 980px; margin: 0 auto; padding: 24px 20px 80px; }
+nav {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+  gap: 14px; padding-bottom: 18px; border-bottom: 1px solid var(--border); margin-bottom: 44px;
+}
+.brand {
+  display: inline-flex; align-items: center; gap: 10px; text-decoration: none;
+  font-weight: 700; font-size: 1.05rem; letter-spacing: -0.02em; color: #e2e2e6;
+}
+.brand img { width: 28px; height: 28px; border-radius: 7px; }
+.lang-nav { display: flex; flex-wrap: wrap; gap: 6px; }
+.lang-nav a {
+  text-decoration: none; font-size: 0.78rem; padding: 4px 10px; border-radius: 999px;
+  background: var(--surface); border: 1px solid var(--border); color: var(--muted);
+  transition: border-color .15s, color .15s, background .15s;
+}
+.lang-nav a:hover { border-color: var(--border-strong); color: var(--text); }
+.lang-nav a.active { background: var(--accent); color: var(--ink); border-color: var(--accent); font-weight: 700; }
+
+.hero {
+  display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 36px; align-items: center;
+  padding: 16px 0 40px;
+}
+@media (max-width: 760px) {
+  .hero { grid-template-columns: 1fr; text-align: center; }
+  .hero-actions { justify-content: center; }
+  .fader-demo { margin: 0 auto; }
+}
+.eyebrow {
+  display: inline-block; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.04em;
+  color: var(--muted); background: var(--surface-2); border: 1px solid var(--border);
+  padding: 5px 13px; border-radius: 999px; margin-bottom: 18px;
+}
+h1 {
+  font-size: clamp(2rem, 4.6vw, 3.1rem); line-height: 1.13; letter-spacing: -0.03em;
+  margin: 0 0 18px; font-weight: 700; color: #e4e4e8;
+}
+.lead { color: var(--muted); font-size: 1.04rem; margin: 0 0 28px; max-width: 560px; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.cta {
+  display: inline-flex; align-items: center; gap: 8px; padding: 13px 24px; border-radius: 14px;
+  background: var(--accent); color: var(--ink); font-weight: 700; text-decoration: none;
+  font-size: 0.96rem; transition: opacity .15s, transform .15s;
+}
+.cta:hover { opacity: 0.92; transform: translateY(-1px); }
+.cta-secondary {
+  display: inline-flex; align-items: center; gap: 6px; padding: 12px 18px; border-radius: 14px;
+  background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
+  text-decoration: none; font-size: 0.9rem; font-weight: 600;
+}
+.cta-secondary:hover { border-color: var(--border-strong); }
+
+.fader-demo {
+  width: 244px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: 34px; padding: 24px 20px 22px; text-align: center;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+}
+.fader-readout {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 2.3rem; font-weight: 700; letter-spacing: -0.03em; margin-bottom: 16px; color: #d4d4d8;
+}
+.fader-readout span { font-size: 1rem; color: var(--muted); font-weight: 500; margin-left: 3px; }
+.capsule {
+  width: 92px; height: 210px; margin: 0 auto; border-radius: 30px;
+  background: #161618; border: 1px solid rgba(255,255,255,0.12);
+  position: relative; overflow: hidden;
+}
+.capsule-fill {
+  position: absolute; bottom: 0; left: 0; right: 0; height: 42%;
+  background: linear-gradient(to bottom, #ceced2 0%, #c4c4c8 22%);
+}
+.capsule-tick {
+  position: absolute; left: 50%; transform: translateX(-50%);
+  width: 14px; height: 1.5px; border-radius: 2px;
+}
+.min-pill {
+  display: inline-block; margin-top: 16px; padding: 6px 14px; border-radius: 999px;
+  background: #18181b; border: 1px solid rgba(255,255,255,0.14);
+  font-size: 0.76rem; color: var(--text); font-weight: 600;
+}
+.capsule-note { font-size: 0.74rem; color: var(--muted); margin-top: 10px; }
+
+.section { margin-top: 60px; }
+.section h2 { font-size: 1.48rem; letter-spacing: -0.02em; margin: 0 0 18px; color: #e2e2e6; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(265px, 1fr)); gap: 16px; }
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 22px;
+}
+.card h3 { margin: 0 0 8px; font-size: 1.03rem; color: #e0e0e4; }
+.card p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+a.guide-card {
+  display: block; text-decoration: none;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 20px;
+  transition: border-color .15s, transform .15s;
+}
+a.guide-card:hover { border-color: var(--border-strong); transform: translateY(-2px); }
+a.guide-card h3 { margin: 0 0 6px; font-size: 1.01rem; color: #e0e0e4; }
+a.guide-card p { margin: 0; color: var(--muted); font-size: 0.9rem; }
+.guide-tag {
+  display: inline-block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em;
+  color: var(--muted); margin-bottom: 8px;
+}
+
+details {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+  padding: 16px 20px; margin-bottom: 10px;
+}
+summary { cursor: pointer; font-weight: 600; font-size: 0.98rem; color: #dfdfE4; }
+details p { color: var(--muted); margin: 10px 0 0; font-size: 0.93rem; }
+
+article.guide { max-width: 740px; }
+article.guide h2 { margin-top: 34px; font-size: 1.32rem; color: #e2e2e6; }
+article.guide p, article.guide li { color: #b8b8c2; font-size: 0.98rem; }
+article.guide ol, article.guide ul { padding-left: 22px; }
+article.guide li { margin-bottom: 8px; }
+.breadcrumb { font-size: 0.84rem; color: var(--muted); margin-bottom: 20px; }
+.breadcrumb a { color: var(--muted); text-decoration: none; }
+.breadcrumb a:hover { color: var(--text); }
+.callout {
+  background: var(--surface-2); border: 1px solid var(--border); border-radius: 18px;
+  padding: 20px 22px; margin: 28px 0;
+}
+
+footer {
+  margin-top: 72px; padding-top: 22px; border-top: 1px solid var(--border);
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+  gap: 14px; color: var(--muted); font-size: 0.85rem;
+}
+footer a { color: var(--muted); text-decoration: none; margin-left: 16px; }
+footer a:hover { color: var(--text); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav aria-label="Primary">
+      <a class="brand" href="https://minvolume.piggydance.tech/de/">
+        <img src="https://minvolume.piggydance.tech/assets/icon-512.png" alt="Min Volume icon" width="28" height="28" />
+        <span>Min Volume</span>
+      </a>
+      <div class="lang-nav" aria-label="Language">
+        <a href="https://minvolume.piggydance.tech/" hreflang="en">EN</a>
+        <a href="https://minvolume.piggydance.tech/zh/" hreflang="zh-Hans">简体中文</a>
+        <a href="https://minvolume.piggydance.tech/zh-tw/" hreflang="zh-Hant">繁體中文</a>
+        <a href="https://minvolume.piggydance.tech/ja/" hreflang="ja">日本語</a>
+        <a href="https://minvolume.piggydance.tech/ko/" hreflang="ko">한국어</a>
+        <a href="https://minvolume.piggydance.tech/es/" hreflang="es">Español</a>
+        <a href="https://minvolume.piggydance.tech/fr/" hreflang="fr">Français</a>
+        <a href="https://minvolume.piggydance.tech/de/" class="active" hreflang="de">Deutsch</a>
+        <a href="https://minvolume.piggydance.tech/pt/" hreflang="pt">Português</a>
+        <a href="https://minvolume.piggydance.tech/ru/" hreflang="ru">Русский</a>
+      </div>
+    </nav>
+
+    <main>
+      <div class="breadcrumb">
+        <a href="https://minvolume.piggydance.tech/de/">Min Volume</a> / <span>Android Mindestlautstärke zu laut</span>
+      </div>
+
+      <article class="guide">
+        <h1>Android Mindestlautstärke zu laut? So stellst du dein Handy noch leiser</h1>
+        <p class="lead">Im stillen Schlafzimmer oder mit empfindlichen In-Ear-Kopfhörern ist Lautstärkestufe 1 auf vielen Android-Geräten noch unangenehm laut — und eine Stufe tiefer direkt stumm.</p>
+
+        <h2>Warum Stufe 1 so laut wirkt</h2>
+        <p>Android-Lautstärketasten nutzen feste Gerätestufen mit großem Sprung von 0 auf 1. Bei Bluetooth-Kopfhörern verstärkt die Option „Absolute Lautstärke“ diese groben Sprünge zusätzlich.</p>
+        <p>Min Volume fügt auf unterstützten Geräten eine präzise Absenkung von −1 dB bis −40 dB im Medienkanal hinzu und bleibt beim App-Wechsel aktiv.</p>
+        <h2>Automatische Bluetooth-Profile &amp; sicherer Wecker</h2>
+        <p>Separate Pegel für Lautsprecher, Kabelkopfhörer und Bluetooth werden automatisch umgeschaltet; Anrufe und Morgenwecker pausieren die Absenkung zuverlässig.</p>
+
+        <h2>In 3 Schritten unter die Mindestlautstärke</h2>
+        <ol>
+          <li><strong>Niedrigste Systemlautstärke tippen</strong> — Tippe in Min Volume auf die Taste unter dem Regler, um die Systemlautstärke direkt auf Stufe 1 zu setzen.</li>
+          <li><strong>Vertikalregler in 1-dB-Schritten absenken</strong> — Ziehe den Regler nach unten bis zur angenehmen Einschlaf-Lautstärke (z. B. −20 dB).</li>
+          <li><strong>Optional: Bluetooth-Entwickleroption</strong> — Aktiviere bei Bedarf „Absolute Lautstärke deaktivieren“ in den Android-Entwickleroptionen und verbinde deine Earbuds erneut.</li>
+        </ol>
+
+        <div class="callout">
+          <h3 style="margin:0 0 8px;">1-dB-Feinregelung unter dem Systemminimum</h3>
+          <p style="margin:0 0 16px;">Bis −40 dB leiser, automatische Bluetooth-Profile, Sleep-Timer mit Fade-out und blendfreies OLED-Nachtdesign.</p>
+          <a class="cta" href="https://play.google.com/store/apps/details?id=com.piggydance.minvolume" target="_blank" rel="noopener">Bei Google Play laden</a>
+        </div>
+
+        <h2>Weitere Seiten</h2>
+        <ul>
+          <li><a href="https://minvolume.piggydance.tech/de/">Min Volume Startseite (Deutsch)</a></li>
+          <li><a href="https://minvolume.piggydance.tech/guides/bluetooth-earbuds-too-loud-minimum-volume/">Bluetooth Earbuds Too Loud (English)</a></li>
+        </ul>
+      </article>
+    </main>
+
+    <footer>
+      <span>© 2026 <a href="https://piggydance.tech/" style="margin-left:0;">PiggyDance</a> · Min Volume for Android</span>
+      <div>
+        <a href="https://minvolume.piggydance.tech/de/">Home</a>
+        <a href="https://minvolume.piggydance.tech/privacy.html">Datenschutz</a>
+        <a href="https://minvolume.piggydance.tech/terms.html">Nutzungsbedingungen</a>
+        <a href="https://play.google.com/store/apps/details?id=com.piggydance.minvolume" target="_blank" rel="noopener">Google Play</a>
+      </div>
+    </footer>
+  </div>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4f2781507a404dff8997798f3d877872"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
