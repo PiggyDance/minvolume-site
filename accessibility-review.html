@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Min Volume AccessibilityService API demonstration</title>
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+    body { margin: 0; line-height: 1.6; }
+    main { max-width: 44rem; margin: auto; padding: 2rem 1.25rem 3rem; }
+    h1 { font-size: clamp(1.75rem, 6vw, 2.35rem); line-height: 1.15; }
+    video { display: block; width: 100%; max-width: 24rem; max-height: 80vh; background: black; border-radius: 12px; }
+    code { font-size: 0.92em; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Min Volume AccessibilityService API demonstration</h1>
+    <p>Android 2.1.0, version code 10 (<code>com.piggydance.minvolume</code>).</p>
+    <video controls playsinline preload="metadata" aria-label="Min Volume AccessibilityService prominent disclosure and edge volume slider demonstration">
+      <source src="accessibility-edge-bar-en-US.mp4" type="video/mp4">
+    </video>
+    <p><a href="accessibility-edge-bar-en-US.mp4">Open the MP4 directly</a></p>
+    <p>This video demonstrates Min Volume’s optional <strong>Edge volume slider</strong> feature and its in-app <strong>Prominent Disclosure</strong> before directing the user to Android Accessibility Settings:</p>
+    <ol>
+      <li>The user opens <strong>Settings</strong> in Min Volume and toggles <strong>Edge volume slider</strong>.</li>
+      <li>Min Volume displays an explicit prominent disclosure dialog explaining that the <strong>AccessibilityService API</strong> (<code>flagRequestFilterKeyEvents</code> with <code>canRetrieveWindowContent="false"</code>) is used solely to detect physical volume button presses and display the custom full-range edge volume slider, without reading screen text or collecting/sharing any Accessibility data.</li>
+      <li>Only after tapping <strong>Agree &amp; Enable</strong> is the user taken to Android Accessibility Settings to enable Min Volume, which then renders the translucent edge volume slider overlay.</li>
+    </ol>
+    <p><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of Service</a> · <a href="./">Min Volume Home</a></p>
+  </main>
+</body>
+</html>
