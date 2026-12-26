@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "styleStudioProductIds": [
+    "minvolume_style_tip_050",
+    "minvolume_style_tip_100",
+    "minvolume_style_tip_200",
+    "minvolume_style_tip_300",
+    "minvolume_style_tip_500",
+    "minvolume_style_tip_1000",
+    "minvolume_tip_tier_1",
+    "minvolume_tip_tier_2",
+    "minvolume_tip_tier_3",
+    "minvolume_tip_tier_4",
+    "minvolume_tip_tier_5",
+    "minvolume_tip_tier_6",
+    "minvolume_tip_promo_1",
+    "minvolume_tip_promo_2",
+    "minvolume_tip_small",
+    "minvolume_tip_medium",
+    "minvolume_tip_large"
+  ],
+  "developerProductIds": [
+    "minvolume_tip_small",
+    "minvolume_tip_medium",
+    "minvolume_tip_large",
+    "minvolume_style_tip_050",
+    "minvolume_style_tip_100",
+    "minvolume_style_tip_200",
+    "minvolume_style_tip_300",
+    "minvolume_style_tip_500",
+    "minvolume_tip_promo_1",
+    "minvolume_tip_promo_2"
+  ],
+  "preferDedicatedStyleSkusWhenAvailable": true,
+  "preferDedicatedDeveloperSkusWhenAvailable": true,
+  "defaultSelectedIndex": 0,
+  "promoCampaign": {
+    "enabled": false,
+    "badge": {
+      "default": "",
+      "zh": "",
+      "ja": "",
+      "ko": ""
+    }
+  }
+}

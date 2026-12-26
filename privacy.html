@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <title>Min Volume Privacy Policy</title>
-  <meta name="description" content="Privacy Policy for Min Volume for Android, covering local audio settings, diagnostics, Google AdMob advertising, and UMP consent choices.">
+  <meta name="description" content="Privacy Policy for Min Volume for Android, covering local audio settings, optional AccessibilityService volume-key overlay, Google Play Billing, Google AdMob, and UMP consent choices.">
   <link rel="canonical" href="https://minvolume.piggydance.tech/privacy.html">
   <link rel="icon" type="image/png" sizes="512x512" href="https://minvolume.piggydance.tech/assets/icon-512.png">
   <meta property="og:site_name" content="Min Volume">
   <meta property="og:title" content="Min Volume — Privacy Policy">
-  <meta property="og:description" content="How PiggyDance handles local preferences, Google AdMob, and privacy choices in Min Volume for Android.">
+  <meta property="og:description" content="How PiggyDance handles local preferences, optional AccessibilityService volume-key control, Google Play Billing, Google AdMob, and privacy choices in Min Volume for Android.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://minvolume.piggydance.tech/privacy.html">
   <style>
@@ -55,21 +55,27 @@
 
     <article id="en" lang="en" aria-labelledby="title-en">
       <h1 id="title-en">Min Volume Privacy Policy</h1>
-      <div class="updated">Effective <time datetime="2026-12-10">December 10, 2026</time> · Package: <code>com.piggydance.minvolume</code></div>
+      <div class="updated">Effective <time datetime="2026-12-27">December 27, 2026</time> · Package: <code>com.piggydance.minvolume</code></div>
       <p>This policy covers Min Volume for Android, published by PiggyDance (小猪跳动). The app works without an account and does not upload your audio or personal files to PiggyDance servers.</p>
 
       <h3>Audio controls and local settings</h3>
-      <p>Min Volume uses Android’s media volume, audio output type, and audio mode to apply fine-grained attenuation, remember per-output-device profiles, and pause attenuation during phone calls or alarms on supported devices. All audio controls and preferences (attenuation level, output profiles, and sleep timer options) are processed and stored locally in Android’s private app storage. You can delete these preferences at any time by clearing Min Volume’s storage or uninstalling the app.</p>
+      <p>Min Volume uses Android’s media volume, audio output type, and audio mode to apply fine-grained attenuation, remember per-output-device profiles, and pause attenuation during phone calls or alarms on supported devices. All audio controls, visual slider styles, and preferences (attenuation level, output profiles, and sleep timer options) are processed and stored locally in Android’s private app storage. You can delete these preferences at any time by clearing Min Volume’s storage or uninstalling the app.</p>
+
+      <h3>Optional AccessibilityService API (Physical Volume Key Edge Bar)</h3>
+      <p>If you choose to agree to the in-app disclosure and enable Min Volume in Android Accessibility Settings, Min Volume uses the Android <strong>AccessibilityService API</strong> solely to detect physical hardware volume button presses (and check whether a camera app, phone call, or screenshot key combination is active so they pass through normally) in order to display the custom full-range edge volume slider. Window content inspection is strictly disabled (<code>canRetrieveWindowContent="false"</code>): Min Volume never reads screen text, typed input, passwords, notifications, or personal content, and never collects, stores, or transmits Accessibility data off your device. You may turn this optional feature off at any time in Settings or Android Accessibility Settings.</p>
+
+      <h3>In-App Purchases &amp; Support Tips (Google Play Billing)</h3>
+      <p>Optional one-time support tips and visual edge slider style unlocks are processed exclusively through <strong>Google Play Billing</strong>. PiggyDance never receives, processes, or stores your payment card, Google account email, or billing address. Min Volume queries Google Play locally to display dynamic regional pricing/promotional offers, and verifies purchase entitlement, refund status, and user-initiated Google Play Order ID (<code>GPA.</code>) restoration requests through an encrypted PiggyDance verification worker using one-way <code>SHA-256</code> cryptographic hashes of an anonymous app-install identifier and transaction/order tokens (with raw tokens discarded once verified).</p>
 
       <h3>Advertising &amp; Google AdMob (UMP consent)</h3>
-      <p>Min Volume integrates <strong>Google Mobile Ads SDK (AdMob)</strong> and <strong>Google User Messaging Platform (UMP)</strong> to display ads inside the Developer / About screen and manage regional consent choices. Depending on your region (such as EEA, UK, or Switzerland) and your consent selections, Google and its advertising partners may collect and share the following categories of data, encrypted in transit:</p>
+      <p>Min Volume integrates <strong>Google Mobile Ads SDK (AdMob)</strong> and <strong>Google User Messaging Platform (UMP)</strong> to serve ads inside the Developer / About screen and user-initiated rewarded video ads inside the Edge Slider Style Studio screen, as well as to manage regional consent choices. Depending on your region (such as EEA, UK, or Switzerland) and your consent selections, Google and its advertising partners may collect and share the following categories of data, encrypted in transit:</p>
       <ul>
         <li><strong>Approximate location</strong> (for ad delivery, analytics, and fraud prevention)</li>
         <li><strong>App interactions</strong> (for ad measurement, analytics, and fraud prevention)</li>
         <li><strong>Crash logs and Diagnostics</strong> (for stability, analytics, and fraud prevention)</li>
         <li><strong>Device or other IDs, including Android Advertising ID</strong> (for advertising, frequency capping, analytics, and fraud prevention)</li>
       </ul>
-      <p>You can reset or limit your Advertising ID in Android Settings and review Google’s practices in <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer">Google’s Advertising Privacy Policy</a>.</p>
+      <p>You can update your ad privacy choices inside the app where required, reset or limit your Advertising ID in Android Settings, and review Google’s practices in <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer">Google’s Advertising Privacy Policy</a>.</p>
 
       <h3>Analytics &amp; Crash Reporting (Firebase)</h3>
       <p>Min Volume integrates <strong>Google Analytics for Firebase</strong> and <strong>Firebase Crashlytics</strong> to understand aggregate app usage (such as feature adoption, output device category, and session duration) and diagnose crashes. These telemetry events do not include audio contents, personal files, or account credentials, and are encrypted in transit. Analytics and ad consent preferences are synchronized with Google Consent Mode / UMP where required.</p>
@@ -87,14 +93,20 @@
 
     <article id="zh-cn" lang="zh-Hans" aria-labelledby="title-cn">
       <h2 class="policy-heading" id="title-cn">Min Volume 隐私政策</h2>
-      <div class="updated">生效日期：<time datetime="2026-12-10">2026 年 12 月 10 日</time> · 包名：<code>com.piggydance.minvolume</code></div>
+      <div class="updated">生效日期：<time datetime="2026-12-27">2026 年 12 月 27 日</time> · 包名：<code>com.piggydance.minvolume</code></div>
       <p>本政策适用于小猪跳动（PiggyDance）发布的 Android 版 Min Volume。您无需注册账号即可使用本应用，本应用不会向 PiggyDance 服务器上传您的音频内容或个人文件。</p>
 
       <h3>音频控制与本地设置</h3>
-      <p>在支持的设备上，Min Volume 使用 Android 提供的媒体音量、音频输出类型和音频模式施加精细音量衰减、记忆各输出设备配置，并在来电或闹钟期间自动暂停衰减。所有音量档位、输出设备配置与睡眠定时偏好均仅在您的设备本地处理并保存在 Android 应用私有存储中。您可以随时在系统设置中清除应用数据或卸载应用以删除本地设置。</p>
+      <p>在支持的设备上，Min Volume 使用 Android 提供的媒体音量、音频输出类型和音频模式施加精细音量衰减、记忆各输出设备配置，并在来电或闹钟期间自动暂停衰减。所有音量档位、侧边音量条视觉样式、输出设备配置与睡眠定时偏好均仅在您的设备本地处理并保存在 Android 应用私有存储中。您可以随时在系统设置中清除应用数据或卸载应用以删除本地设置。</p>
+
+      <h3>可选无障碍服务 API（实体音量键侧边音量条）</h3>
+      <p>仅当您在应用内阅读显著披露说明并主动前往系统无障碍设置开启开关时，Min Volume 才会使用 Android <strong>无障碍服务（AccessibilityService API）</strong>检测实体音量加/减键按下事件（并识别相机、通话或截屏组合键以自动放行），用于显示自定义全量程边缘音量条。窗口内容读取权限已彻底关闭（<code>canRetrieveWindowContent="false"</code>）：本应用绝不读取任何屏幕文字、输入内容、密码、通知或个人资料，也绝不收集、存储或向设备外传输任何无障碍数据。您可随时在应用设置或系统无障碍设置中关闭此可选功能。</p>
+
+      <h3>应用内购买与赞赏支持（Google Play 结算）</h3>
+      <p>应用内的自愿打赏支持与侧边音量条样式解锁均由 <strong>Google Play 结算服务（Google Play Billing）</strong>独立完成支付处理。PiggyDance 不会接收、处理或存储您的银行卡、Google 账号邮箱或账单地址信息。除在设备本地查询实时区域价格与促销折扣外，为支持换机/跨账号「通过 Google Play 订单号（<code>GPA.</code>）恢复已购记录」及退款状态核销，应用会通过传输加密向 PiggyDance 订单校验服务发送随机匿名安装标识及交易凭证的单向 <code>SHA-256</code> 哈希摘要（校验完成后即擦除原始交易令牌，不留存任何明文订单号或个人身份信息）。</p>
 
       <h3>广告服务与 Google AdMob（UMP 隐私同意）</h3>
-      <p>Min Volume 集成了 <strong>Google Mobile Ads SDK（AdMob）</strong> 与 <strong>Google UMP 隐私同意框架</strong>，用于在「关于 / 开发者」页面展示广告并管理地区性隐私同意选项。在传输加密保护下，Google 及其广告合作伙伴可能依据您所在地区的法规与您的同意选择，收集并共享大致位置、应用交互信息、崩溃日志、诊断信息及设备广告 ID（Android Advertising ID），用于广告投放、频次控制、数据分析与反作弊。您可在 Android 系统设置中重置或限制广告 ID，并可在 <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer">Google 广告隐私政策</a> 了解更多详情。</p>
+      <p>Min Volume 集成了 <strong>Google Mobile Ads SDK（AdMob）</strong> 与 <strong>Google UMP 隐私同意框架</strong>，用于在「关于 / 开发者」页面展示广告、在「侧边音量条样式」页面提供用户主动触发的激励视频解锁，并管理地区性隐私同意选项。在传输加密保护下，Google 及其广告合作伙伴可能依据您所在地区的法规与您的同意选择，收集并共享大致位置、应用交互信息、崩溃日志、诊断信息及设备广告 ID（Android Advertising ID），用于广告投放、频次控制、数据分析与反作弊。您可在适用地区通过页面内的广告隐私选项修改授权，在 Android 系统设置中重置或限制广告 ID，并可在 <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer">Google 广告隐私政策</a> 了解更多详情。</p>
 
       <h3>使用统计与崩溃诊断（Firebase）</h3>
       <p>Min Volume 集成了 <strong>Google Analytics for Firebase</strong> 与 <strong>Firebase Crashlytics</strong>，用于统计匿名汇总的功能使用习惯（如输出设备类型、衰减档位区间、单次使用时长等）与崩溃诊断。上报事件不包含任何音频内容、个人文件或账号信息，并全程加密传输，在适用地区同步遵循 Google Consent Mode / UMP 同意设置。</p>
@@ -111,14 +123,20 @@
 
     <article id="zh-tw" lang="zh-Hant" aria-labelledby="title-tw">
       <h2 class="policy-heading" id="title-tw">Min Volume 隱私權政策</h2>
-      <div class="updated">生效日期：<time datetime="2026-12-10">2026 年 12 月 10 日</time> · 套件名稱：<code>com.piggydance.minvolume</code></div>
+      <div class="updated">生效日期：<time datetime="2026-12-27">2026 年 12 月 27 日</time> · 套件名稱：<code>com.piggydance.minvolume</code></div>
       <p>本政策適用於小豬跳動（PiggyDance）發布的 Android 版 Min Volume。您無須註冊帳戶即可使用本應用程式，本應用程式不會向 PiggyDance 伺服器上傳您的音訊內容。</p>
 
       <h3>音訊控制與本機設定</h3>
-      <p>在支援的裝置上，Min Volume 使用 Android 提供的媒體音量、音訊輸出類型與音訊模式套用細緻音量衰減、記憶各輸出裝置設定，並在通話或鬧鐘期間自動暫停衰減。所有偏好設定僅儲存在裝置私有儲存空間中，可隨時透過清除應用程式資料或解除安裝來刪除。</p>
+      <p>在支援的裝置上，Min Volume 使用 Android 提供的媒體音量、音訊輸出類型與音訊模式套用細緻音量衰減、記憶各輸出裝置設定，並在通話或鬧鐘期間自動暫停衰減。所有音量偏好與側邊音量條樣式僅儲存在裝置私有儲存空間中，可隨時透過清除應用程式資料或解除安裝來刪除。</p>
+
+      <h3>選用無障礙服務 API（實體音量鍵側邊音量條）</h3>
+      <p>僅當您同意應用程式內說明並主動於系統無障礙設定開啟時，Min Volume 才會使用 Android <strong>AccessibilityService API</strong> 偵測實體音量按鍵（並辨識相機、通話或截圖組合鍵以自動放行），以顯示自訂側邊音量條。視窗內容讀取已完全停用（<code>canRetrieveWindowContent="false"</code>），絕不讀取螢幕文字、密碼或個人資料，亦不會對外傳送任何無障礙資訊。</p>
+
+      <h3>應用程式內購買與打賞（Google Play 結帳）</h3>
+      <p>選用的打賞支持與側邊音量條樣式解鎖皆透過 <strong>Google Play Billing</strong> 處理。PiggyDance 不會取得或儲存您的付款卡或 Google 帳戶信箱資訊；除本機查詢即時價格與優惠外，為支援跨裝置或跨帳號之 Google Play 訂單編號（<code>GPA.</code>）自助恢復與退款狀態核對，僅透過加密連線以隨機匿名安裝識別碼與交易編號之單向 <code>SHA-256</code> 雜湊摘要進行驗證，不留存明文訂單資料。</p>
 
       <h3>廣告服務與 Google AdMob（UMP 同意機制）</h3>
-      <p>Min Volume 整合 <strong>Google Mobile Ads SDK（AdMob）</strong> 與 <strong>Google UMP</strong> 以於開發者頁面顯示廣告並管理地區性同意選項。在傳輸加密保護下，Google 及其合作夥伴可能依您的地區與同意設定收集並共享概略位置、應用程式互動、當機記錄、診斷資訊與裝置廣告 ID（Advertising ID），用於廣告投放、分析與防詐欺。您可在 Android 系統設定中重設或限制廣告 ID。</p>
+      <p>Min Volume 整合 <strong>Google Mobile Ads SDK（AdMob）</strong> 與 <strong>Google UMP</strong> 以於開發者頁面顯示廣告、於側邊音量條樣式頁提供使用者主動點擊的獎勵影片廣告，並管理地區性同意選項。在傳輸加密保護下，Google 及其合作夥伴可能依您的地區與同意設定收集並共享概略位置、應用程式互動、當機記錄、診斷資訊與裝置廣告 ID（Advertising ID），用於廣告投放、分析與防詐欺。您可在 Android 系統設定中重設或限制廣告 ID。</p>
 
       <h3>使用統計與當機診斷（Firebase）</h3>
       <p>Min Volume 整合 <strong>Google Analytics for Firebase</strong> 與 <strong>Firebase Crashlytics</strong>，用於彙整匿名功能使用數據與當機診斷，不會收集任何音訊內容或個人檔案，並全程加密傳輸。</p>
